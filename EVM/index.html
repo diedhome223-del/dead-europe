@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="XD.css">
+</head>
+
+<body class="back">
+
+    <div class="preloader">
+        <div class="preloader__row">
+            <div class="preloader__item"></div>
+            <div class="preloader__item"></div>
+        </div>
+    </div>
+
+    <script>
+        window.onload = function () {
+            document.body.classList.add('loaded');
+        }
+    </script>
+
+    <script>
+        window.onload = function () {
+            document.body.classList.add('loaded_hiding');
+            window.setTimeout(function () {
+                document.body.classList.add('loaded');
+                document.body.classList.remove('loaded_hiding');
+            }, 500);
+        }
+    </script>
+
+    <header class="welcome">
+        <div class="container">
+            <div class="welk">WELCOME</div>
+        </div>
+        <div class="container2">To The Dead Europe</div>
+    </header>
+
+    <body class="abouts">
+        <div class="about">here you will see all bad things in the world what I found</div>
+        <div class="about">you can send your news to my email</div>
+        <div class="about">deadeuropean@gmail.com</div>
+        <div class="about">************************</div>
+        <li class="about"><a class="link" href="aboutme.html">about me</a></li>
+        <li class="about"><a class="link" href="rules.html">rules</a></li>
+        <li class="about"><a class="link" href="deadeurope.html">Explore Dead Europe</a></li>
+        <div class="about">************************</div>
+
+    </body>
+
+    <audio autoplay loop src="assets/god of new world.mp3"></audio>
+
+</body>
+
+</html>

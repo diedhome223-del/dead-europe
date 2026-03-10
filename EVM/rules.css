@@ -1,0 +1,13 @@
+@font-face {
+    font-family: 'Algerian';
+}
+
+body {
+
+    background-color: black;
+
+    color: rgb(64, 255, 0);
+    font-family: 'Algerian';
+
+
+}
